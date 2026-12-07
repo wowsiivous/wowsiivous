@@ -3,8 +3,75 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>WOW! Siivous – Joensuu</title>
-<meta name="description" content="Luotettavaa kotisiivousta, yrityssiivousta ja ikkunanpesua Joensuun keskustassa ja lähiympäristössä. Kotitalousvähennys, maksuton tarjous saman päivän aikana.">
+<title>Kotisiivous, yrityssiivous ja ikkunanpesu Joensuu | WOW! Siivous</title>
+<meta name="description" content="Luotettava kotisiivous, yrityssiivous ja ikkunanpesu Joensuun keskustassa ja lähiympäristössä. Selkeä hinnoittelu 30 €/h (alv 0 %), kotitalousvähennys ja nopea yhteydenotto.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#2BBCD4">
+<link rel="canonical" href="https://wowsiivous.fi/">
+
+<!-- Open Graph / Somelinkit -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fi_FI">
+<meta property="og:site_name" content="WOW! Siivous">
+<meta property="og:url" content="https://wowsiivous.fi/">
+<meta property="og:title" content="Kotisiivous, yrityssiivous ja ikkunanpesu Joensuu | WOW! Siivous">
+<meta property="og:description" content="Luotettava ja huolellinen siivouspalvelu koteihin ja yrityksiin Joensuussa. Pyydä tarjous – vastaan saman päivän aikana.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Kotisiivous, yrityssiivous ja ikkunanpesu Joensuu | WOW! Siivous">
+<meta name="twitter:description" content="Luotettava ja huolellinen siivouspalvelu koteihin ja yrityksiin Joensuussa. Pyydä tarjous – vastaan saman päivän aikana.">
+<!-- Jakokuva (1200x630 px) lisätään tähän, kun se on valmis: -->
+<!-- <meta property="og:image" content="https://wowsiivous.fi/og-image.jpg"> -->
+
+<!-- Strukturoitu data (LocalBusiness) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HomeAndConstructionBusiness",
+  "name": "WOW! Siivous",
+  "description": "Luotettava kotisiivous, yrityssiivous ja ikkunanpesu Joensuun keskustassa ja lähiympäristössä.",
+  "url": "https://wowsiivous.fi/",
+  "email": "wowsiivous@gmail.com",
+  "founder": {
+    "@type": "Person",
+    "name": "Noora Hurskainen"
+  },
+  "areaServed": {
+    "@type": "City",
+    "name": "Joensuu"
+  },
+  "priceRange": "30 €/h (alv 0 %)",
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Siivouspalvelut",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Kotisiivous Joensuu",
+          "url": "https://wowsiivous.fi/kotisiivous.html"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Yrityssiivous Joensuu",
+          "url": "https://wowsiivous.fi/yrityssiivous.html"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Ikkunanpesu Joensuu",
+          "url": "https://wowsiivous.fi/ikkunanpesu.html"
+        }
+      }
+    ]
+  }
+}
+</script>
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;900&family=Inter:wght@400;500&display=swap" rel="stylesheet">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
@@ -17,7 +84,7 @@
   --text:#1C3A40;
   --muted:#5A8A93;
 }
-html{scroll-behavior:smooth;scroll-padding-top:3.5rem;}
+html{scroll-behavior:smooth;}
 body{font-family:'Inter',sans-serif;color:var(--text);background:var(--white);overflow-x:hidden;}
 
 /* NAV */
@@ -49,9 +116,6 @@ nav{position:sticky;top:0;z-index:100;background:rgba(255,255,255,0.95);backdrop
 .hero-trust{margin-top:2.5rem;display:flex;gap:1.5rem;justify-content:center;flex-wrap:wrap;}
 .trust-item{display:flex;align-items:center;gap:0.4rem;font-size:clamp(0.8rem,2.5vw,0.88rem);color:var(--muted);font-weight:500;}
 .trust-dot{width:7px;height:7px;border-radius:50%;background:var(--aqua);flex-shrink:0;}
-/* hero ilman CTA-painiketta: tiiviimpi väli leipätekstin ja luottamusrivin välissä */
-.hero-copy .hero-sub{margin-bottom:1.75rem;}
-.hero-copy .hero-trust{margin-top:0;}
 
 /* PRICE STRIP */
 .price-strip{background:var(--aqua);color:white;text-align:center;padding:1rem 2rem;font-family:'Nunito',sans-serif;font-weight:700;font-size:clamp(0.85rem,3vw,1rem);}
@@ -195,10 +259,7 @@ footer a:hover{color:white;}
 .hero-inner .bubble{pointer-events:auto;}
 .hero-photo{position:relative;width:fit-content;margin:0 auto;order:-1;}
 .photo-bubble{position:relative;width:clamp(150px,44vw,190px);aspect-ratio:1;border-radius:50%;animation:pbfloat 7s ease-in-out infinite;}
-.photo-bubble img{width:100%;height:100%;display:block;border-radius:50%;object-fit:cover;object-position:50% 22%;transition:transform .3s ease;}
-.photo-link{display:block;width:100%;height:100%;border-radius:50%;overflow:hidden;}
-.photo-link:hover img{transform:scale(1.04);}
-.photo-link:focus-visible{outline:3px solid var(--aqua-dark);outline-offset:6px;}
+.photo-bubble img{width:100%;height:100%;display:block;border-radius:50%;object-fit:cover;object-position:50% 22%;}
 .photo-bubble::before{content:"";position:absolute;inset:0;border-radius:50%;pointer-events:none;
   background:radial-gradient(circle at 24% 18%,rgba(255,255,255,0.75) 0 2.5%,rgba(255,255,255,0) 8%),radial-gradient(circle at 76% 82%,rgba(255,255,255,0.5) 0 3%,rgba(255,255,255,0) 8%),radial-gradient(circle at 50% 50%,rgba(255,255,255,0) 62%,rgba(109,216,234,0.28) 82%,rgba(43,188,212,0.5) 100%);
   box-shadow:inset 0 0 34px rgba(109,216,234,0.5),0 0 0 3px rgba(255,255,255,0.85),0 0 0 4.5px rgba(43,188,212,0.3),0 16px 44px rgba(43,188,212,0.22);}
@@ -313,6 +374,7 @@ footer a:hover{color:white;}
       <div class="hero-badge">✨ Joensuun keskusta ja lähiympäristö &nbsp;|&nbsp; 4H-yritys</div>
       <h1>Siivous, josta tulee<br><span class="wow">WOW!-tunne<i class="spk s1" aria-hidden="true"></i><i class="spk s2" aria-hidden="true"></i><i class="spk s3" aria-hidden="true"></i><i class="spk s4" aria-hidden="true"></i><i class="spk s5" aria-hidden="true"></i><i class="spk s6" aria-hidden="true"></i><i class="flare" aria-hidden="true"></i></span></h1>
       <p class="hero-sub">Ammattitaitoista koti- ja yrityssiivousta Joensuun alueella. Saat maksuttoman tarjouksen saman päivän aikana.</p>
+      <a href="#varaa" class="btn-primary">Pyydä ilmainen tarjous →</a>
       <div class="hero-trust">
         <div class="trust-item"><div class="trust-dot"></div>30 €/tunti · Alv 0%</div>
         <div class="trust-item"><div class="trust-dot"></div>Kotitalousvähennys</div>
@@ -321,7 +383,7 @@ footer a:hover{color:white;}
     </div>
     <div class="hero-photo">
       <div class="photo-bubble">
-        <a href="#yrittaja" class="photo-link" aria-label="Tutustu Nooraan"><img src="noora.jpg" alt="Noora Hurskainen" width="640" height="829" fetchpriority="high"></a>
+        <img src="noora.jpg" alt="Noora Hurskainen" width="640" height="829" fetchpriority="high">
       </div>
       <div class="hb-tag">Hei, olen Noora</div>
       <div class="bubble b9" aria-hidden="true"></div>
@@ -423,8 +485,8 @@ footer a:hover{color:white;}
     <img src="noora.jpg" alt="Noora Hurskainen" class="about-photo" width="640" height="829">
     <div class="about-text">
       <p>Minulle tärkeintä on, että voit olla tyytyväinen lopputulokseen ja luottaa siihen, että kaikki hoituu sovitusti. Tavoitteeni on ylittää odotuksesi jokaisella siivouskerralla. ✨</p>
-      <p>Aloitin yrittäjänä jo vuonna 2022 ystäväni kanssa, ja voitimme Pohjois-Karjalan <span class="nw">Uskalla Yrittää -kilpailussa</span> parhaan NY-yrityksen kategorian.</p>
-      <p>Olen joensuulainen, luonteeltani reipas, aurinkoinen ja järjestelmällinen. Täsmällisyys, huolellisuus ja hyvä asiakaspalvelu eivät ole minulle lupauksia vaan tapa tehdä työtä.</p>
+      <p>Ensimmäinen kokemukseni yrittäjyydestä syntyi jo vuonna 2022, kun lähdimme ystäväni kanssa kehittämään yhteistä liikeideaa. Voitimme Pohjois-Karjalan <span class="nw">Uskalla Yrittää -kilpailussa</span> parhaan NY-yrityksen kategorian.</p>
+      <p>Olen luonteeltani reipas, aurinkoinen ja järjestelmällinen. Täsmällisyys, huolellisuus ja hyvä asiakaspalvelu eivät ole minulle lupauksia vaan tapa tehdä työtä.</p>
       <p>Kun valitset WOW! Siivouksen, tiedät aina, kuka kotiisi tulee. Saat henkilökohtaista palvelua ja huolellista jälkeä, ja hyvän mielen kaupan päälle. ❤️</p>
       <div class="about-tags">
         <span class="about-tag">☀️ Reipas</span>
