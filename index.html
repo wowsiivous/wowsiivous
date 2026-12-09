@@ -393,6 +393,10 @@ nav{gap:.75rem;}
   .nav-logo{font-size:1.15rem;}
   .nav-cta{padding:.45rem .95rem;font-size:.82rem;}
 }
+
+/* "Hei, olen Noora" links to the About section */
+a.hb-tag{text-decoration:none;cursor:pointer;transition:background .2s,color .2s,box-shadow .2s;}
+a.hb-tag:hover,a.hb-tag:focus-visible{background:var(--aqua-deep);color:#fff;box-shadow:0 4px 14px rgba(19,120,139,.3);}
 </style>
 <link rel="preload" as="image" href="noora.jpg">
 </head>
@@ -436,7 +440,7 @@ nav{gap:.75rem;}
       <div class="photo-bubble">
         <img src="noora.jpg" alt="Noora Hurskainen" width="640" height="829" fetchpriority="high">
       </div>
-      <div class="hb-tag">Hei, olen Noora</div>
+      <a class="hb-tag" href="#yrittaja" aria-label="Hei, olen Noora – lue lisää yrittäjästä">Hei, olen Noora</a>
       <div class="bubble b9" aria-hidden="true"></div>
       <div class="bubble b10" aria-hidden="true"></div>
     </div>
